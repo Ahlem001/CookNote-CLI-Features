@@ -1,0 +1,1446 @@
+[
+  {
+    "id": "r-001",
+    "title": "Pâtes au thon",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "r-001",
+    "ingredients": [
+      {
+        "name": "Pâtes",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Thon",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Tomates concassées",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuire les pâtes selon le paquet.",
+      "Chauffer les tomates et ajouter le thon émietté.",
+      "Mélanger avec les pâtes égouttées."
+    ]
+  },
+  {
+    "id": "r-003",
+    "title": "Omelette aux pommes de terre",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "r-003",
+    "ingredients": [
+      {
+        "name": "Œufs",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Huile",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Couper les pommes de terre en petits dés et les faire dorer à couvert.",
+      "Verser les œufs battus et cuire à feu doux jusqu’à prise."
+    ]
+  },
+  {
+    "id": "r-006",
+    "title": "Soupe de lentilles corail",
+    "category": "entrée",
+    "difficulty": "facile",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "r-006",
+    "ingredients": [
+      {
+        "name": "Lentilles corail",
+        "quantity": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Carotte",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Eau",
+        "quantity": 650,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Rincer les lentilles et couper la carotte.",
+      "Mijoter dans l’eau environ 25 minutes puis mixer."
+    ]
+  },
+  {
+    "id": "r-014",
+    "title": "Pancakes à la banane",
+    "category": "petit-déjeuner",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "r-014",
+    "ingredients": [
+      {
+        "name": "Banane",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Farine",
+        "quantity": 70,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Écraser la banane et mélanger avec les œufs et la farine.",
+      "Cuire de petites portions de pâte dans une poêle en les retournant."
+    ]
+  },
+  {
+    "id": "r-021",
+    "title": "Crêpes au chocolat",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 4,
+    "image": "r-021",
+    "ingredients": [
+      {
+        "name": "Farine",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Lait",
+        "quantity": 320,
+        "unit": "ml"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Chocolat noir",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Fouetter les œufs avec la farine et le sel. Verser le lait progressivement, puis incorporer le beurre fondu.",
+      "Verser une petite louche de pâte dans une poêle antiadhésive chaude. Cuire chaque crêpe sur les deux faces.",
+      "Faire fondre le chocolat au bain-marie, garnir les crêpes et les replier."
+    ]
+  },
+  {
+    "id": "r-022",
+    "title": "Brik à l'œuf et au thon",
+    "category": "entrée",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "r-022",
+    "ingredients": [
+      {
+        "name": "Feuilles de brik",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Thon égoutté",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Pomme de terre",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Câpres",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Persil",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Huile de friture",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Cuire la pomme de terre à l’eau, puis l’écraser avec le thon, les câpres et le persil.",
+      "Disposer la farce sur chaque feuille en laissant un creux, y casser un œuf et refermer en triangle. Préparer et cuire une brik à la fois.",
+      "Dorer les deux faces dans l’huile chaude en maintenant le bord fermé au départ. Poursuivre jusqu’à ce que l’œuf soit pris, égoutter et servir avec le citron."
+    ]
+  },
+  {
+    "id": "r-024",
+    "title": "Pommes de terre rôties au paprika",
+    "category": "snack",
+    "difficulty": "facile",
+    "durationMin": 40,
+    "servings": 2,
+    "image": "r-024",
+    "ingredients": [
+      {
+        "name": "Pommes de terre",
+        "quantity": 450,
+        "unit": "g"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Paprika",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 220 °C. Couper les pommes de terre en quartiers de taille régulière et les sécher.",
+      "Les enrober d’huile, de paprika et de sel, puis les étaler en une couche sur la plaque.",
+      "Rôtir 30 à 35 minutes, en retournant les quartiers à mi-cuisson."
+    ]
+  },
+  {
+    "id": "r-025",
+    "title": "Œufs brouillés aux champignons",
+    "category": "petit-déjeuner",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "r-025",
+    "ingredients": [
+      {
+        "name": "Œufs",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "Champignons",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée"
+      },
+      {
+        "name": "Poivre",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Émincer les champignons et les faire revenir dans la moitié du beurre jusqu’à évaporation de leur eau.",
+      "Battre et assaisonner les œufs. Ajouter le reste du beurre à la poêle, baisser le feu et verser les œufs.",
+      "Remuer doucement jusqu’à ce que les œufs soient pris, puis servir."
+    ]
+  },
+  {
+    "id": "r-026",
+    "title": "Mousse au chocolat",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 135,
+    "servings": 4,
+    "image": "r-026",
+    "ingredients": [
+      {
+        "name": "Chocolat noir",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Crème liquide entière froide",
+        "quantity": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "Sucre glace",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Faire fondre le chocolat au bain-marie. Le laisser tiédir pour qu’il reste fluide.",
+      "Monter la crème froide avec le sucre glace. Mélanger une petite partie au chocolat, puis incorporer le reste à la spatule.",
+      "Répartir en verrines et réfrigérer au moins deux heures."
+    ]
+  },
+  {
+    "id": "r-027",
+    "title": "Fricassé tunisien",
+    "category": "entrée",
+    "difficulty": "moyenne",
+    "durationMin": 125,
+    "servings": 4,
+    "image": "r-027",
+    "ingredients": [
+      {
+        "name": "Farine",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Levure boulangère sèche",
+        "quantity": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Eau tiède",
+        "quantity": 170,
+        "unit": "ml"
+      },
+      {
+        "name": "Sel",
+        "quantity": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Sucre",
+        "quantity": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Huile de friture",
+        "quantity": 350,
+        "unit": "ml"
+      },
+      {
+        "name": "Thon égoutté",
+        "quantity": 130,
+        "unit": "g"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Olives",
+        "quantity": 12,
+        "unit": "pièces"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 2,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Pétrir la farine avec la levure, le sucre, l’eau et le sel. Couvrir et laisser lever environ une heure.",
+      "Former huit petits pains ovales et les laisser lever encore 20 minutes. Cuire les pommes de terre et les œufs durs à part.",
+      "Frire les pains à 170–175 °C jusqu’à ce qu’ils soient dorés et cuits, puis les égoutter.",
+      "Les ouvrir et répartir la harissa, les pommes de terre, les œufs, le thon et les olives."
+    ]
+  },
+  {
+    "id": "r-028",
+    "title": "Lasagnes à la bolognaise",
+    "category": "plat",
+    "difficulty": "moyenne",
+    "durationMin": 90,
+    "servings": 4,
+    "image": "r-028",
+    "ingredients": [
+      {
+        "name": "Feuilles de lasagne",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Bœuf haché",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Coulis de tomates",
+        "quantity": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Carotte",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Lait",
+        "quantity": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Farine",
+        "quantity": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Parmesan râpé",
+        "quantity": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Faire revenir l’oignon et la carotte hachés dans l’huile. Ajouter la viande, l’émietter et la cuire complètement avant de verser le coulis. Saler et mijoter 25 minutes.",
+      "Pour la béchamel, cuire brièvement la farine dans le beurre fondu. Incorporer le lait au fouet et laisser épaissir.",
+      "Alterner sauce bolognaise, feuilles et béchamel selon les instructions des feuilles. Terminer avec le parmesan.",
+      "Cuire environ 35 minutes à 190 °C, jusqu’à ce que le centre soit bien chaud et que les feuilles soient tendres."
+    ]
+  },
+  {
+    "id": "r-029",
+    "title": "Tajine tunisien au poulet",
+    "category": "plat",
+    "difficulty": "moyenne",
+    "durationMin": 60,
+    "servings": 4,
+    "image": "r-029",
+    "ingredients": [
+      {
+        "name": "Blanc de poulet",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 6,
+        "unit": "pièces"
+      },
+      {
+        "name": "Fromage râpé",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Persil",
+        "quantity": 0.5,
+        "unit": "botte"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Curcuma",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Couper les pommes de terre en dés, les huiler avec la moitié de l’huile et les rôtir à 200 °C jusqu’à tendreté.",
+      "Faire revenir l’oignon et le poulet en petits dés avec l’huile restante, le curcuma et le sel. Cuire complètement le poulet.",
+      "Mélanger les œufs battus, le fromage, le persil, le poulet et les pommes de terre. Verser dans un moule.",
+      "Cuire à 180 °C environ 25 minutes, jusqu’à ce que le centre soit pris. Découper en carrés."
+    ]
+  },
+  {
+    "id": "r-030",
+    "title": "Kafteji tunisien",
+    "category": "plat",
+    "difficulty": "moyenne",
+    "durationMin": 45,
+    "servings": 4,
+    "image": "r-030",
+    "ingredients": [
+      {
+        "name": "Pommes de terre",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Potiron",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Poivrons verts",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "Huile de friture",
+        "quantity": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Tabel et karouia",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Tailler les pommes de terre et le potiron en dés et les poivrons en morceaux. Éponger les légumes avant de les cuire.",
+      "Frire les légumes séparément jusqu’à tendreté puis les égoutter. Cuire les tomates à la poêle jusqu’à réduction de leur jus.",
+      "Cuire les œufs séparément jusqu’à ce qu’ils soient pris. Hacher grossièrement les œufs et les légumes ensemble.",
+      "Ajouter le tabel et karouia, le sel et l’huile d’olive, puis servir chaud."
+    ]
+  },
+  {
+    "id": "r-031",
+    "title": "Makarouna salsa tunisienne",
+    "category": "plat",
+    "difficulty": "moyenne",
+    "durationMin": 70,
+    "servings": 4,
+    "image": "r-031",
+    "ingredients": [
+      {
+        "name": "Macaronis",
+        "quantity": 350,
+        "unit": "g"
+      },
+      {
+        "name": "Bœuf à mijoter",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ail",
+        "quantity": 3,
+        "unit": "gousses"
+      },
+      {
+        "name": "Concentré de tomates",
+        "quantity": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Tabel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Eau",
+        "quantity": 550,
+        "unit": "ml"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Dans l’huile, faire dorer l’oignon et le bœuf en petits morceaux. Ajouter l’ail, le concentré, la harissa et le tabel, puis faire revenir deux minutes.",
+      "Ajouter l’eau et le sel, couvrir et faire mijoter jusqu’à tendreté. Découvrir en fin de cuisson pour obtenir une sauce nappante.",
+      "Cuire les macaronis al dente séparément et les égoutter. Les mélanger à la sauce et servir chaud."
+    ]
+  },
+  {
+    "id": "r-032",
+    "title": "Poulet au citron et aux olives",
+    "category": "plat",
+    "difficulty": "moyenne",
+    "durationMin": 55,
+    "servings": 4,
+    "image": "r-032",
+    "ingredients": [
+      {
+        "name": "Hauts de cuisse de poulet",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "Olives vertes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Bouillon de volaille",
+        "quantity": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Thym",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Dorer le poulet dans l’huile, le réserver puis faire revenir l’oignon et l’ail.",
+      "Remettre le poulet dans la poêle avec le bouillon et le thym. Couvrir et laisser mijoter environ 25 minutes.",
+      "Ajouter les olives rincées et le citron en tranches. Poursuivre jusqu’à 74 °C au cœur du poulet et laisser réduire la sauce."
+    ]
+  },
+  {
+    "id": "r-033",
+    "title": "Tarte aux pommes maison",
+    "category": "dessert",
+    "difficulty": "moyenne",
+    "durationMin": 95,
+    "servings": 6,
+    "image": "r-033",
+    "ingredients": [
+      {
+        "name": "Farine",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Beurre froid",
+        "quantity": 110,
+        "unit": "g"
+      },
+      {
+        "name": "Eau froide",
+        "quantity": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée"
+      },
+      {
+        "name": "Pommes",
+        "quantity": 5,
+        "unit": "pièces"
+      },
+      {
+        "name": "Sucre",
+        "quantity": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Sabler la farine avec le beurre et le sel. Ajouter l’eau et former une pâte sans trop la travailler. Réfrigérer 30 minutes.",
+      "Étaler la pâte dans un moule, piquer le fond et disposer les pommes en tranches. Saupoudrer de sucre et de cannelle.",
+      "Cuire à 190 °C environ 40 minutes, jusqu’à ce que la pâte soit dorée et les pommes tendres."
+    ]
+  },
+  {
+    "id": "r-034",
+    "title": "Couscous tunisien à l'agneau",
+    "category": "plat",
+    "difficulty": "difficile",
+    "durationMin": 135,
+    "servings": 4,
+    "image": "r-034",
+    "ingredients": [
+      {
+        "name": "Semoule moyenne",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Épaule d’agneau",
+        "quantity": 650,
+        "unit": "g"
+      },
+      {
+        "name": "Pois chiches cuits",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Carottes",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Courgettes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Concentré de tomates",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Tabel et karouia",
+        "quantity": 2,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 4,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Eau",
+        "quantity": 1200,
+        "unit": "ml"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Faire dorer l’agneau et l’oignon avec la moitié de l’huile dans le bas du couscoussier. Faire revenir le concentré, la harissa et les épices, puis ajouter l’eau et le sel.",
+      "Faire mijoter l’agneau. Ajouter les carottes et les pommes de terre après 45 minutes, puis les courgettes et les pois chiches vers la fin pour que les légumes restent entiers.",
+      "Humidifier la semoule avec un peu d’eau et le reste de l’huile. La cuire à la vapeur au-dessus du bouillon en deux passages d’environ 20 minutes, en l’égrenant entre les deux.",
+      "Quand l’agneau est tendre, assouplir la semoule avec quelques louches de sauce et disposer la viande et les légumes dessus."
+    ]
+  },
+  {
+    "id": "r-035",
+    "title": "Mloukhia tunisienne",
+    "category": "plat",
+    "difficulty": "difficile",
+    "durationMin": 360,
+    "servings": 4,
+    "image": "r-035",
+    "ingredients": [
+      {
+        "name": "Poudre de feuilles de corète",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Bœuf à mijoter",
+        "quantity": 700,
+        "unit": "g"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Eau",
+        "quantity": 2000,
+        "unit": "ml"
+      },
+      {
+        "name": "Ail",
+        "quantity": 5,
+        "unit": "gousses"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Tabel et karouia",
+        "quantity": 2,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Laurier",
+        "quantity": 2,
+        "unit": "feuilles"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Dans une marmite, mélanger à froid la poudre de corète et l’huile jusqu’à obtenir une pâte lisse. Incorporer progressivement l’eau chaude au fouet.",
+      "Porter à un frémissement, puis cuire à feu doux environ deux heures en remuant régulièrement pour éviter que la sauce accroche.",
+      "Mélanger le bœuf avec l’ail, la harissa, le sel et les épices, puis l’ajouter avec le laurier. Couvrir partiellement et poursuivre la cuisson à feu doux deux à trois heures. Ajouter de l’eau chaude si la sauce épaissit trop tôt.",
+      "La viande doit être tendre et la sauce sombre, brillante et nappante. Retirer le laurier et servir avec du pain."
+    ]
+  },
+  {
+    "id": "r-036",
+    "title": "Chapati tunisien",
+    "category": "snack",
+    "difficulty": "difficile",
+    "durationMin": 110,
+    "servings": 4,
+    "image": "r-036",
+    "ingredients": [
+      {
+        "name": "Farine",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Semoule fine",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Levure boulangère sèche",
+        "quantity": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Eau tiède",
+        "quantity": 240,
+        "unit": "ml"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Sel",
+        "quantity": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "Thon égoutté",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Fromage",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 2,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Pétrir la farine et la semoule avec la levure, l’eau, l’huile et le sel. Couvrir et laisser lever environ une heure.",
+      "Diviser la pâte en quatre pâtons. Former des disques épais, laisser reposer 10 minutes, puis cuire à feu moyen dans une poêle, environ 5 minutes par face selon l’épaisseur.",
+      "Cuire quatre omelettes fines jusqu’à ce qu’elles soient prises. Ouvrir les pains et y répartir harissa, omelette, thon et fromage.",
+      "Repasser les sandwichs à la poêle pour les servir chauds."
+    ]
+  },
+  {
+    "id": "r-037",
+    "title": "Osban tunisien",
+    "category": "plat",
+    "difficulty": "difficile",
+    "durationMin": 160,
+    "servings": 4,
+    "image": "r-037",
+    "ingredients": [
+      {
+        "name": "Tripes d’agneau nettoyées",
+        "quantity": 450,
+        "unit": "g"
+      },
+      {
+        "name": "Foie d’agneau",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Cœur d’agneau",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Riz",
+        "quantity": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Pois chiches cuits",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Persil",
+        "quantity": 1,
+        "unit": "botte"
+      },
+      {
+        "name": "Épinards",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Menthe séchée",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Ail",
+        "quantity": 3,
+        "unit": "gousses"
+      },
+      {
+        "name": "Tabel et karouia",
+        "quantity": 2,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Concentré de tomates",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Eau",
+        "quantity": 1000,
+        "unit": "ml"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Utiliser des tripes déjà nettoyées par le boucher. Les couper en panneaux assez larges pour former des poches. Rincer et égoutter le riz, puis couper le foie et le cœur en petits dés.",
+      "Mélanger les abats en dés, le riz, les pois chiches, les herbes, l’ail, les épices, la moitié du sel et une cuillerée de concentré. Former des poches avec de la ficelle alimentaire et les garnir aux deux tiers pour laisser la place au riz. Fermer les poches.",
+      "Faire revenir l’oignon dans l’huile avec le reste du concentré. Ajouter l’eau et le reste du sel. Déposer les poches dans la sauce frémissante.",
+      "Cuire doucement 75 à 100 minutes jusqu’à tendreté, en retournant les poches si nécessaire. Vérifier que le centre de la farce atteint au moins 74 °C. Retirer la ficelle avant de servir."
+    ]
+  },
+  {
+    "id": "r-038",
+    "title": "Baklawa tunisienne aux amandes",
+    "category": "dessert",
+    "difficulty": "difficile",
+    "durationMin": 180,
+    "servings": 8,
+    "image": "r-038",
+    "ingredients": [
+      {
+        "name": "Feuilles de pâte filo",
+        "quantity": 16,
+        "unit": "pièces"
+      },
+      {
+        "name": "Amandes mondées moulues",
+        "quantity": 350,
+        "unit": "g"
+      },
+      {
+        "name": "Beurre clarifié",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sucre",
+        "quantity": 290,
+        "unit": "g"
+      },
+      {
+        "name": "Eau",
+        "quantity": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Eau de fleur d’oranger",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Mélanger les amandes avec 50 g de sucre et la moitié de l’eau de fleur d’oranger. Réserver le reste du sucre pour le sirop.",
+      "Beurrer un plat rectangulaire et superposer huit feuilles de filo en badigeonnant chacune de beurre. Étaler les amandes, puis recouvrir avec les huit feuilles restantes également beurrées.",
+      "Découper en losanges avant la cuisson. Cuire environ 35 minutes à 170 °C, jusqu’à coloration uniforme.",
+      "Faire frémir les 240 g de sucre restants avec l’eau et le jus de citron pendant environ 10 minutes. Hors du feu, ajouter le reste d’eau de fleur d’oranger. Verser le sirop tiède sur la baklawa à la sortie du four et laisser reposer au moins deux heures."
+    ]
+  },
+  {
+    "id": "r-039",
+    "title": "Salade de tomates, concombre, oignon et fromage",
+    "category": "entrée",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "r-039",
+    "ingredients": [
+      {
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Concombre",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Fromage type feta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Poivre",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Laver les légumes. Couper les tomates, le concombre et le fromage en cubes. Émincer finement l’oignon.",
+      "Fouetter le jus du citron avec l’huile et le poivre. Verser sur les légumes, ajouter le fromage et mélanger délicatement."
+    ]
+  },
+  {
+    "id": "r-040",
+    "title": "Courgettes poêlées aux œufs",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "r-040",
+    "ingredients": [
+      {
+        "name": "Courgettes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Persil",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Couper les courgettes en demi-rondelles et hacher l’ail.",
+      "Faire dorer les courgettes dans l’huile 8 à 10 minutes, puis ajouter l’ail et le sel.",
+      "Creuser quatre espaces, casser un œuf dans chacun, couvrir et cuire jusqu’à ce que les blancs et les jaunes soient pris. Parsemer de persil."
+    ]
+  },
+  {
+    "id": "r-041",
+    "title": "Croque tomate et fromage",
+    "category": "snack",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "r-041",
+    "ingredients": [
+      {
+        "name": "Pain de mie",
+        "quantity": 4,
+        "unit": "tranches"
+      },
+      {
+        "name": "Tomate",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Emmental",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Poivre",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Éponger les tranches fines de tomate. Répartir tomate, fromage et poivre sur deux tranches de pain, puis fermer les croques.",
+      "Beurrer l’extérieur et dorer à la poêle à feu moyen environ 3 minutes par face, jusqu’à ce que le fromage soit fondu."
+    ]
+  },
+  {
+    "id": "r-042",
+    "title": "Risotto aux champignons",
+    "category": "plat",
+    "difficulty": "moyenne",
+    "durationMin": 45,
+    "servings": 4,
+    "image": "r-042",
+    "ingredients": [
+      {
+        "name": "Riz arborio",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Champignons",
+        "quantity": 350,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Bouillon de légumes",
+        "quantity": 1000,
+        "unit": "ml"
+      },
+      {
+        "name": "Parmesan",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Persil",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Garder le bouillon chaud. Faire dorer les champignons émincés dans l’huile, puis les réserver.",
+      "Faire revenir l’oignon haché dans la moitié du beurre. Ajouter le riz et remuer jusqu’à ce que les grains deviennent translucides sur les bords.",
+      "Ajouter le bouillon par louches en remuant. Attendre que le liquide soit presque absorbé avant chaque ajout. Après environ 18 à 22 minutes, incorporer les champignons.",
+      "Hors du feu, ajouter le beurre restant et le parmesan. Laisser reposer deux minutes et parsemer de persil."
+    ]
+  },
+  {
+    "id": "r-043",
+    "title": "Hachis parmentier",
+    "category": "plat",
+    "difficulty": "moyenne",
+    "durationMin": 75,
+    "servings": 4,
+    "image": "r-043",
+    "ingredients": [
+      {
+        "name": "Pommes de terre",
+        "quantity": 850,
+        "unit": "g"
+      },
+      {
+        "name": "Bœuf haché",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      },
+      {
+        "name": "Lait",
+        "quantity": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Fromage râpé",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Poivre",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Cuire les pommes de terre pelées à l’eau jusqu’à tendreté. Égoutter et écraser avec le lait chaud, le beurre et la moitié du sel.",
+      "Faire revenir l’oignon et l’ail dans l’huile. Ajouter le bœuf émietté et cuire complètement. Assaisonner avec le reste du sel et le poivre.",
+      "Étaler la viande dans un plat et couvrir de purée. Rayer la surface à la fourchette et ajouter le fromage.",
+      "Gratiner à 200 °C environ 25 minutes, jusqu’à coloration."
+    ]
+  },
+  {
+    "id": "r-044",
+    "title": "Brioches roulées à la cannelle",
+    "category": "dessert",
+    "difficulty": "difficile",
+    "durationMin": 165,
+    "servings": 8,
+    "image": "r-044",
+    "ingredients": [
+      {
+        "name": "Farine",
+        "quantity": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Lait tiède",
+        "quantity": 170,
+        "unit": "ml"
+      },
+      {
+        "name": "Levure boulangère sèche",
+        "quantity": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Œuf",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 85,
+        "unit": "g"
+      },
+      {
+        "name": "Sucre",
+        "quantity": 110,
+        "unit": "g"
+      },
+      {
+        "name": "Sel",
+        "quantity": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 2,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Mélanger la farine avec la levure, 40 g de sucre et le sel. Ajouter le lait, l’œuf et 55 g de beurre mou. Pétrir jusqu’à obtenir une pâte lisse.",
+      "Couvrir et laisser lever environ une heure, jusqu’à ce que la pâte ait presque doublé.",
+      "Étaler en rectangle, tartiner les 30 g de beurre restants et saupoudrer de cannelle et de 70 g de sucre. Rouler, découper en huit et déposer dans un plat.",
+      "Laisser lever 35 à 45 minutes, puis cuire 20 à 25 minutes à 180 °C. Laisser tiédir avant de servir."
+    ]
+  }
+]
